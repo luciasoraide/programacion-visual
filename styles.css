@@ -1,0 +1,43 @@
+p {
+    color:white; 
+    background-color: black;
+}
+
+h1 {
+    color: blue;
+
+    border-width: 5px;
+    border-color: red;
+    border-style: solid;
+
+ /* margin-top: 50px;
+    margin-left: 50px;
+    margin-bottom: 50px;
+    margin-right: 50px; */
+   
+    /* margin: 50px; */
+
+   /* margin-top: 20px;
+    margin-right: 80px; 
+    margin-bottom: 30px;
+    margin-left: 50px; */
+
+    margin: 20px 80px 30px 50px;
+
+    /* padding-top: 80px;
+    padding-left: 30px;
+    padding-bottom: 40px;
+    padding-right: 50px; */
+
+    padding: 80px 50px 40px 30px;
+} 
+
+#parrafo-especial{
+    color: green;
+    background-color: aqua;
+}
+
+.oferta{
+    background-color: orange;
+    color: green;
+}
