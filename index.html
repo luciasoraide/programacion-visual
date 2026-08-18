@@ -16,7 +16,7 @@
         <p>html (Estructura del documento)</p>
         <p id="parrafo-especial">//Lenguaje de etiquetas (tag)</p>
 
-        <h1>css</h1>
+        <h1 id="titulo-principal">css</h1>
         <h2>//Lenguaje de estilos</h2>
 
         <h6>js (Vanilla)</h6>
@@ -40,9 +40,11 @@
         </ol>
 
         <form>
-            <input type="text">
+            <label>Nombre</label>   
+            <input id="nombre-usuario" type="text">
 
-            <input type="password">
+            <label>Contraseña</label>
+            <input id="contrasenia" type="password">
             
             <input type="color">
 
@@ -55,7 +57,14 @@
                 <option>España</option>
             </select>
 
-            <table>
+ 
+        </form>
+
+        <button id="btn-guardar">Guardar</button>
+
+        <button id="btn-mostrar-contrasenia">mostrar</button>
+
+        <table>
                 <thead>
                     <tr>
                         <th>nombre</th>
@@ -73,7 +82,6 @@
                     </tr> 
                 </tbody> 
             </table>
-        </form>
 
         react
         //Libreria de javascript
@@ -82,7 +90,7 @@
 
         //Control de versiones 
 
-        <script src="intro.js"></script>
+        <script src="manipulacion-dom.js"></script>
     </body>
 
 </html>
